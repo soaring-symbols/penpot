@@ -44,6 +44,7 @@ Dependencies are tracked in `package-lock.json` (npm).
 - Mono SVGs are drawn in `currentColor`, which Penpot would turn into black, so the UI replaces it with the chosen color (`tintSvg`) before sending a mark.
 - Marks are square (a `64` viewBox for logos, `24` for icons and tails), so `plugin.ts` resizes the group to the size on both sides; resizing a group scales what it holds.
 - Penpot has no drag and drop from a plugin's UI onto the canvas and no notifications: a click inserts, and errors show in the UI's status line.
+- With `"version": 2` in the manifest, Penpot moves the UI URL's query into its hash (`/#/?theme=dark`), so the UI reads the theme from either (`themeFromUrl`), never from `location.search` alone.
 - `penpot.ui.open` takes a URL relative to the manifest: `./?theme=…` is the page at the root, which Workers assets serve as `index.html` (a link to `/index.html` would be redirected).
 - The UI accepts messages only from `parent`, the Penpot window the plugin runs in.
 - The main thread can only be tried inside Penpot. The UI can be checked in a browser at `http://localhost:4400/?theme=dark` (or `light`) while `npm run dev` runs: it lists airlines and shows their marks, and a click does nothing, since nothing answers its messages.

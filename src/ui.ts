@@ -34,6 +34,7 @@ import {
     DEFAULT_SETTINGS,
     type MainMessage,
     parseSettings,
+    themeFromUrl,
     type MarkPayload,
     SIZES,
     type Settings,
@@ -567,14 +568,14 @@ document.addEventListener('keydown', (event) => {
 
 /* Penpot */
 
-// Penpot's theme, from the query string the main thread opens the UI with,
-// then each change it passes on
+// Penpot's theme, from the URL Penpot opens the UI at, then each change the
+// main thread passes on
 const setTheme = (theme: unknown) => {
     if (theme === 'light' || theme === 'dark') {
         document.documentElement.dataset.theme = theme satisfies Theme
     }
 }
-setTheme(new URLSearchParams(location.search).get('theme'))
+setTheme(themeFromUrl(location.href))
 
 addEventListener('message', (event: MessageEvent<MainMessage>) => {
     if (event.source !== parent) return

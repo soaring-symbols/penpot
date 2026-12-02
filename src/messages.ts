@@ -30,6 +30,20 @@ export const parseSettings = (saved: unknown): Settings => {
     }
 }
 
+// The theme Penpot opens the UI with. Penpot adds it to the URL itself, and
+// for a version 2 manifest moves the whole query into the hash
+// (`/#/?theme=dark`), so it is looked for there as well as in the query
+export const themeFromUrl = (url: string): Theme | undefined => {
+    const { search, hash } = new URL(url)
+    const query = hash.includes('?') ? hash.slice(hash.indexOf('?')) : ''
+    for (const params of [search, query]) {
+        const theme = new URLSearchParams(params).get('theme')
+        if (theme === 'light' || theme === 'dark') return theme
+    }
+
+    return undefined
+}
+
 /** What an inserted mark carries from the UI. */
 export interface MarkPayload {
     /** The SVG source, already tinted when mono. */

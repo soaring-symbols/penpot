@@ -14,6 +14,7 @@ import {
 const SETTINGS_KEY = 'settings'
 
 // Relative to manifest.json: the UI's page, told the theme to start with
+// (Penpot adds it too, and for a version 2 manifest moves it into the hash)
 penpot.ui.open('Soaring Symbols', `./?theme=${penpot.theme}`, {
     width: 360,
     height: 560,

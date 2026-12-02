@@ -1,6 +1,11 @@
 import assert from 'node:assert/strict'
 import { describe, it } from 'node:test'
-import { DEFAULT_SETTINGS, parseSettings, SIZES } from '../src/messages.ts'
+import {
+    DEFAULT_SETTINGS,
+    parseSettings,
+    SIZES,
+    themeFromUrl,
+} from '../src/messages.ts'
 
 describe('parseSettings', () => {
     it('gives the defaults for nothing saved', () => {
@@ -23,5 +28,22 @@ describe('parseSettings', () => {
             parseSettings({ size: 65, monoColor: 'red' }),
             DEFAULT_SETTINGS,
         )
+    })
+})
+
+describe('themeFromUrl', () => {
+    const BASE = 'https://penpot.soaringsymbols.org/'
+
+    it('reads the theme from the hash, where Penpot moves the query', () => {
+        assert.equal(themeFromUrl(`${BASE}#/?theme=dark`), 'dark')
+    })
+
+    it('reads the theme from the query', () => {
+        assert.equal(themeFromUrl(`${BASE}?theme=light`), 'light')
+    })
+
+    it('ignores anything but light and dark', () => {
+        assert.equal(themeFromUrl(`${BASE}#/?theme=system`), undefined)
+        assert.equal(themeFromUrl(BASE), undefined)
     })
 })
