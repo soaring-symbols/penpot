@@ -1,0 +1,10 @@
+# Response headers for every file. Penpot loads manifest.json and plugin.js
+# from penpot.app (or a self-hosted instance) with fetch, so they need CORS;
+# the UI is shown in a frame, so no X-Frame-Options. no-cache makes a push
+# to main reach every user on their next open.
+/*
+  Access-Control-Allow-Origin: *
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Content-Type-Options: nosniff
+  Cache-Control: no-cache

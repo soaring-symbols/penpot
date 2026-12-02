@@ -1,0 +1,8 @@
+{
+    "name": "Soaring Symbols",
+    "description": "Search 180+ airlines and their alliances, and insert their logos, icons and tails as vector layers.",
+    "version": 2,
+    "code": "plugin.js",
+    "icon": "icon.png",
+    "permissions": ["content:read", "content:write", "allow:localstorage"]
+}

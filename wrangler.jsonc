@@ -1,0 +1,16 @@
+// The Worker that serves the plugin: dist/ as static assets, no code of its
+// own. Workers Builds runs `npm run build`, then `npx wrangler deploy`, on
+// every push to main, and `wrangler deploy` replaces the Worker's settings
+// with this file, so keep them here rather than in the dashboard.
+{
+    "name": "soaring-symbols-penpot",
+    "compatibility_date": "2026-12-02",
+    "assets": { "directory": "./dist" },
+    // Served on penpot.soaringsymbols.org, whose manifest.json users install;
+    // workers.dev stays on for previews
+    "routes": [
+        { "pattern": "penpot.soaringsymbols.org", "custom_domain": true },
+    ],
+    "workers_dev": true,
+    "preview_urls": true,
+}

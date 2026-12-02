@@ -1,0 +1,36 @@
+{
+  "name": "soaring-symbols-penpot",
+  "version": "0.6.1",
+  "private": true,
+  "description": "Penpot plugin to search airlines and insert their Soaring Symbols logos, icons and tails into designs.",
+  "license": "MIT",
+  "author": {
+    "name": "Anh Thang Bui",
+    "url": "https://anhthang.org"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/build.js --serve",
+    "preview": "node scripts/build.js && wrangler dev --port 4400",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "dependencies": {
+    "soaring-symbols": "^0.6.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@penpot/plugin-types": "^1.6.0",
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.1",
+    "typescript-eslint": "^8.74.0",
+    "wrangler": "^4.170.0"
+  }
+}
