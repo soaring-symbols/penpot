@@ -30,6 +30,11 @@
                 --bg-warning-tertiary: #fff1c2;
                 --border: #dedede;
             }
+            /* Penpot's modal has its own padding around the frame, so the panel
+               adds none of its own: just enough for focus outlines to show */
+            :root {
+                --gutter: 2px;
+            }
             * {
                 box-sizing: border-box;
                 margin: 0;
@@ -87,7 +92,7 @@
             }
             /* The detail view's only rule is under the size control */
             header {
-                padding: 8px;
+                padding: 8px var(--gutter);
                 display: flex;
                 gap: 6px;
                 align-items: center;
@@ -149,7 +154,7 @@
                 overflow-y: auto;
             }
             .notice {
-                margin: 8px;
+                margin: 8px var(--gutter);
                 padding: 6px 8px;
                 border-radius: 8px;
                 background: var(--bg-warning-tertiary);
@@ -165,8 +170,8 @@
                 align-items: center;
                 gap: 10px;
                 width: 100%;
-                padding: 6px 12px;
-                border-radius: 0;
+                padding: 6px 8px;
+                border-radius: 8px;
                 background: transparent;
                 text-align: left;
                 cursor: pointer;
@@ -220,7 +225,7 @@
                 display: grid;
                 grid-template-columns: repeat(3, 1fr);
                 gap: 8px;
-                margin: 0 12px;
+                margin: 0 var(--gutter);
                 padding: 8px 0 10px;
                 border-bottom: 1px solid var(--border);
             }
@@ -303,7 +308,8 @@
                 border-radius: 50%;
             }
             .section-title {
-                padding: 12px 12px 0;
+                /* In the list, in line with the rows' content */
+                padding: 12px 8px 0;
                 font-size: 11px;
                 font-weight: 600;
                 color: var(--text-secondary);
@@ -314,7 +320,11 @@
                 gap: 8px;
                 align-items: baseline;
                 justify-content: space-between;
-                padding: 12px 12px 6px;
+                padding: 12px var(--gutter) 6px;
+            }
+            /* In the detail view, in line with the marks */
+            .detail-head ~ .section-title {
+                padding-inline: var(--gutter);
             }
             .type-title h3 {
                 flex: none;
@@ -331,7 +341,7 @@
             .tiles {
                 display: grid;
                 gap: 8px;
-                padding: 0 12px;
+                padding: 0 var(--gutter);
             }
             /* The column names stay in view while the marks scroll */
             .detail-head {
@@ -453,7 +463,7 @@
             }
             /* How to use a mark, and the website, in one drop-zone-like line */
             footer {
-                padding: 4px 12px 10px;
+                padding: 4px var(--gutter) 2px;
             }
             .hint {
                 display: flex;
