@@ -54,10 +54,12 @@ export interface MarkPayload {
 
 export type UIMessage =
     | { type: 'ready' }
+    // Asks for Penpot's theme again, after the system's changed
+    | { type: 'theme' }
     | { type: 'insert'; mark: MarkPayload }
     | { type: 'settings'; settings: Settings }
 
 export type MainMessage =
-    | { type: 'init'; settings: Settings }
+    | { type: 'init'; settings: Settings; theme: Theme }
     | { type: 'theme'; theme: Theme }
     | { type: 'error'; message: string }

@@ -83,7 +83,14 @@ const isMarkPayload = (data: unknown): data is MarkPayload => {
 penpot.ui.onMessage<UIMessage>((message) => {
     switch (message.type) {
         case 'ready':
-            post({ type: 'init', settings: loadSettings() })
+            post({
+                type: 'init',
+                settings: loadSettings(),
+                theme: penpot.theme,
+            })
+            break
+        case 'theme':
+            post({ type: 'theme', theme: penpot.theme })
             break
         case 'insert':
             if (!isMarkPayload(message.mark)) break
@@ -105,4 +112,7 @@ penpot.ui.onMessage<UIMessage>((message) => {
     }
 })
 
+// A theme picked in Penpot. Penpot following the system's theme fires no
+// event when the system's changes, so the UI asks again then (ui.ts), and
+// penpot.theme, read each time, is the one Penpot shows
 penpot.on('themechange', (theme) => post({ type: 'theme', theme }))

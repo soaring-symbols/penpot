@@ -576,6 +576,12 @@ const setTheme = (theme: unknown) => {
     }
 }
 setTheme(themeFromUrl(location.href))
+// Penpot set to follow the system's theme changes with it but tells
+// plugins nothing, so a change of the system's asks the main thread for
+// Penpot's theme, which is the system's only when Penpot follows it
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () =>
+    send({ type: 'theme' }),
+)
 
 addEventListener('message', (event: MessageEvent<MainMessage>) => {
     if (event.source !== parent) return
@@ -583,6 +589,7 @@ addEventListener('message', (event: MessageEvent<MainMessage>) => {
     switch (message?.type) {
         case 'init':
             settings = parseSettings(message.settings)
+            setTheme(message.theme)
             applySettings()
             if (current) refreshMonoTiles()
             break
