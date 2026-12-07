@@ -41,9 +41,9 @@ Penpot publishes only plugins that work, so submit once the hosted manifest inst
 1. Install `https://penpot.soaringsymbols.org/manifest.json` from the Plugin Manager (`Ctrl` + `Alt` + `P`) and insert a few marks, in both themes.
 2. Open <https://penpot.app/penpothub/plugins/create-plugin> and fill in each field from `LISTING.md`, in the form's order: the texts from its code blocks, `src/icon.png` as the icon, `store/cover.png` as the cover, and the three screenshots in their order.
 3. Tick the terms (<https://penpot.app/terms>) and choose **Submit plugin**. Penpot's team reviews it and writes to the contact email if needed; the form says nothing of how long it takes.
-4. Once it is listed, copy its Penpot Hub address into `README.md` ("Install") and `LISTING.md`, and in soaring-symbols/website drop its `status` and `install` in `app/data/ecosystem.ts` for a link to the Hub page, add its launch to `app/data/ecosystem-changelog.ts` dated that day, and in the library's `README.md` tick its roadmap item off and link the Hub page from the Ecosystem table.
+4. Once it is listed, copy its Penpot Hub address into `README.md` ("Install") and `LISTING.md`, and in soaring-symbols/website drop its `status` and `install` in `app/data/ecosystem.ts` for a link to the Hub page, drop the sentence on installing it from its manifest URL from its launch in `content/changelog/penpot.md` (the launch keeps its date, and shows as Landed once the `status` is gone), and in the library's `README.md` tick its roadmap item off and link the Hub page from the Ecosystem table.
 
 ## After publishing
 
-- If the update brings a change users notice, add a line for it under `### Ecosystem` in the release notes of the soaring-symbols release that shipped the feature (`docs/RELEASING.md` in the library repo says how).
+- If the update brings a change users notice, add a `## <date>` section for it to `content/changelog/penpot.md` in soaring-symbols/website, dated the day users could have it (`content/changelog/README.md` there says how).
 - Keep `LISTING.md` in step with what is live.
