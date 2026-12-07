@@ -26,14 +26,14 @@ npm run dev
 
 `npm run dev` rebuilds on change and serves the plugin at `http://localhost:4400`. In Penpot, install `http://localhost:4400/manifest.json` from the Plugin Manager; Penpot loads it from your computer while `npm run dev` runs. To try only the UI, open `http://localhost:4400/?theme=dark` (or `light`) in a browser.
 
-| Command             | What it does                                               |
-| :------------------ | :--------------------------------------------------------- |
-| `npm run build`     | Build the plugin into `dist/` with esbuild, ready to host. |
-| `npm run dev`       | Rebuild on every change and serve the plugin on port 4400. |
-| `npm run preview`   | Build, then serve it on port 4400 as the Worker does.      |
-| `npm run typecheck` | Type-check with TypeScript.                                |
-| `npm run lint`      | ESLint and Prettier.                                       |
-| `npm test`          | Unit tests for the helpers in `src/` (Node test runner).   |
+| Command | What it does |
+| :--- | :--- |
+| `npm run build` | Build the plugin into `dist/` with esbuild, ready to host. |
+| `npm run dev` | Rebuild on every change and serve the plugin on port 4400. |
+| `npm run preview` | Build, then serve it on port 4400 as the Worker does. |
+| `npm run typecheck` | Type-check with TypeScript. |
+| `npm run lint` | ESLint and Prettier. |
+| `npm test` | Unit tests for the helpers in `src/` (Node test runner). |
 
 ## Deploying and publishing
 
