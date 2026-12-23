@@ -15,7 +15,7 @@ Soaring Symbols
 What the plugin does, what makes it unique, and who might use it.
 
 ```text
-Insert airline logos, icons and tail designs into your designs as vector layers. Soaring Symbols is an open, curated collection of 180+ airlines and the oneworld, SkyTeam and Star Alliance marks, each drawn as clean SVG in color, in one color you pick, and for dark backgrounds, with the logos airlines used before. Made for designers of travel apps, booking flows, airport signage, aviation dashboards and presentations who need the right airline mark without hunting for it.
+Insert airline logos, icons and tail designs into your designs as vector layers. Soaring Symbols is an open, curated collection covering hundreds of airlines and the oneworld, SkyTeam and Star Alliance marks, each drawn as clean SVG in color, in one color you pick, and for dark backgrounds, with the logos airlines used before. Made for designers of travel apps, booking flows, airport signage, aviation dashboards and presentations who need the right airline mark without hunting for it.
 ```
 
 ## Key features and use cases
