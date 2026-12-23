@@ -21,7 +21,7 @@ Insert airline logos, icons and tail designs into your designs as vector layers.
 ## Key features and use cases
 
 ```text
-- Search airlines by name, other names they go by (SWISS), IATA or ICAO code, callsign, and the airline alliances by name; "cargo" lists the cargo airlines.
+- Search airlines by name, other names they go by (SWISS), IATA or ICAO code, callsign, and the airline alliances by name; "cargo" lists the cargo airlines, and a country, a hub, an alliance, "low-cost" or "flag carrier" its airlines.
 - Click a mark to insert it at the center of your view, or into the board you have selected (centered, or placed by its flex or grid layout).
 - Logos, stacked logos, icons and tails, each in color, mono and a version for dark backgrounds.
 - Paint mono marks in any color, or the airline's primary color in one click; the size and color are remembered.

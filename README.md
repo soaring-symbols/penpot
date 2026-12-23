@@ -2,7 +2,7 @@
 
 A [Penpot](https://penpot.app) plugin to search airlines by name, IATA or ICAO code and insert their [Soaring Symbols](https://github.com/soaring-symbols/soaring-symbols) logos, icons and tails into your designs as vector layers, along with the marks of airline alliances.
 
-- Search 180+ airlines by name, other names they go by (SWISS), IATA or ICAO code, callsign or slug, and alliances (oneworld, SkyTeam, Star Alliance) by name. Cargo airlines are marked "Cargo", and searching "cargo" lists them.
+- Search 180+ airlines by name, other names they go by (SWISS), IATA or ICAO code, callsign or slug, and alliances (oneworld, SkyTeam, Star Alliance) by name. Cargo airlines are marked "Cargo", and searching "cargo" lists them. Searching a country, a hub ("HAN"), an alliance, "low-cost" or "flag carrier" lists its airlines, and former names and codes work too.
 - Click a mark to insert it at the center of your view, or into the board you have selected.
 - Marks are inserted as groups named after the airline (e.g. "Vietnam Airlines logo"), at the size you pick, and the color of monochrome marks is yours to pick too, or the airline's primary color. Both are remembered.
 - Each mark type gets a row with its color, mono and dark-background versions in columns.
