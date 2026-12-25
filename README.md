@@ -32,7 +32,7 @@ npm run dev
 | `npm run dev` | Rebuild on every change and serve the plugin on port 4400. |
 | `npm run preview` | Build, then serve it on port 4400 as the Worker does. |
 | `npm run typecheck` | Type-check with TypeScript. |
-| `npm run lint` | ESLint and Prettier. |
+| `npm run lint` | ESLint and oxfmt. |
 | `npm test` | Unit tests for the helpers in `src/` (Node test runner). |
 
 ## Deploying and publishing

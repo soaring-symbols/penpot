@@ -9,8 +9,8 @@
     // Served on penpot.soaringsymbols.org, whose manifest.json users install;
     // workers.dev stays on for previews
     "routes": [
-        { "pattern": "penpot.soaringsymbols.org", "custom_domain": true },
+        { "pattern": "penpot.soaringsymbols.org", "custom_domain": true }
     ],
     "workers_dev": true,
-    "preview_urls": true,
+    "preview_urls": true
 }
